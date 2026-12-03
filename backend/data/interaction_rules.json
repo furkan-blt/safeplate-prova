@@ -1,0 +1,130 @@
+{
+  "medications": [
+    {
+      "id": "warfarin",
+      "name_tr": "Varfarin (Coumadin)",
+      "category_tr": "Kan Sulandırıcı (Antikoagülan)",
+      "fda_generic": "warfarin",
+      "rules": [
+        {
+          "keywords": ["greyfurt", "greyfurt suyu", "grapefruit", "nar", "nar suyu", "kızılcık", "cranberry", "yoğun sarımsak", "sarımsak kürü"],
+          "severity": "RED",
+          "title_tr": "Ciddi Kanama Riski (CYP2C9 / CYP3A4 İnhibisyonu)",
+          "mechanism_tr": "Bu besin karaciğerde ilacın parçalanmasını yavaşlatarak Varfarin etkisini tehlikeli biçimde artırabilir.",
+          "action_tr": "Tüketimden kaçının ve hekiminize/eczacınıza danışın.",
+          "source": "TİTCK Varfarin KÜB Bölüm 4.5 & FDA Coumadin Drug Label"
+        },
+        {
+          "keywords": ["ıspanak", "pazı", "brokoli", "kara lahana", "lahana", "maydanoz", "roka", "semizotu", "asma yaprağı", "yaprak sarma", "tere"],
+          "severity": "YELLOW",
+          "title_tr": "Yüksek K1 Vitamini — INR Dalgalanma Riski",
+          "mechanism_tr": "K1 vitamini açısından zengin yeşil yapraklı sebzeler kan sulandırıcı etkiyi azaltabilir (ani miktar değişimi risklidir).",
+          "action_tr": "Tamamen yasak değildir ancak her hafta sabit ve ölçülü porsiyonda tüketin; ani aşırı porsiyondan kaçının.",
+          "source": "AHA / ACC Antikoagülan Beslenme Rehberi & TİTCK KÜB"
+        }
+      ]
+    },
+    {
+      "id": "atorvastatin",
+      "name_tr": "Atorvastatin / Simvastatin",
+      "category_tr": "Kolesterol İlacı (Statin)",
+      "fda_generic": "atorvastatin",
+      "rules": [
+        {
+          "keywords": ["greyfurt", "greyfurt suyu", "grapefruit", "turunç", "pomelo"],
+          "severity": "RED",
+          "title_tr": "Toksik İlaç Birikimi ve Kas Hasarı Riski",
+          "mechanism_tr": "Greyfurttaki furanokumarinler bağırsak CYP3A4 enzimini bloke ederek statin kan düzeyini katbekat yükseltir.",
+          "action_tr": "Statin kullanırken greyfurt ve greyfurt suyundan tamamen uzak durun.",
+          "source": "FDA Statin Güvenlik Uyarısı & TİTCK Atorvastatin KÜB 4.5"
+        },
+        {
+          "keywords": ["kokoreç", "işkembe", "kelle paça", "tereyağlı", "kızartma", "margarin", "sucuk", "pastırma", "kaymak"],
+          "severity": "YELLOW",
+          "title_tr": "Yüksek Doymuş Yağ / Kolesterol Yükü",
+          "mechanism_tr": "Doğrudan kimyasal ilaç etkileşimi olmasa da yüksek doymuş yağ alımı LDL düşürme tedavisinin etkinliğini zayıflatır.",
+          "action_tr": "Porsiyonu küçültün ve ızgara/haşlama alternatifleri tercih edin.",
+          "source": "Türk Kardiyoloji Derneği Dislipidemi Kılavuzu"
+        }
+      ]
+    },
+    {
+      "id": "ramipril",
+      "name_tr": "Ramipril / Enalapril",
+      "category_tr": "Tansiyon İlacı (ACE İnhibitörü)",
+      "fda_generic": "ramipril",
+      "rules": [
+        {
+          "keywords": ["turşu", "şalgam", "şalgam suyu", "salamura", "soya sosu", "tuz ikamesi", "potasyum tuzu", "hazır noodle", "bulyon"],
+          "severity": "RED",
+          "title_tr": "Aşırı Sodyum / Potasyum Yükü Riski",
+          "mechanism_tr": "Yüksek sodyum tansiyon ilacının kan basıncı kontrolünü bozar; potasyum tuzları ise ACE inhibitörüyle tehlikeli hiperkalemi yapabilir.",
+          "action_tr": "Salamura/aşırı tuzlu suyu içmeyin; potasyumlu diyet tuzu kullanmayın.",
+          "source": "ESC Hipertansiyon Kılavuzu & FDA Ramipril Label"
+        },
+        {
+          "keywords": ["muz", "avokado", "kuru kayısı", "hurma", "patates cipsi", "ıspanak", "mercimek"],
+          "severity": "YELLOW",
+          "title_tr": "Potasyumdan Zengin Gıda — Porsiyon Dikkat",
+          "mechanism_tr": "ACE inhibitörleri böbrekten potasyum atılımını azaltır; art arda yüksek potasyumlu gıda tüketimi serum potasyumunu yükseltebilir.",
+          "action_tr": "Tek porsiyonla sınırlayın; böbrek fonksiyon takibiniz varsa hekiminize danışın.",
+          "source": "National Kidney Foundation & TİTCK Ramipril KÜB 4.4"
+        }
+      ]
+    },
+    {
+      "id": "metformin",
+      "name_tr": "Metformin (Glucophage)",
+      "category_tr": "Tip 2 Diyabet İlacı",
+      "fda_generic": "metformin",
+      "rules": [
+        {
+          "keywords": ["alkol", "bira", "şarap", "rakı", "baklava", "künefe", "tulumba", "şekerli gazoz", "kola", "şerbet"],
+          "severity": "RED",
+          "title_tr": "Laktik Asidoz / Akut Kan Şekeri Sıçraması",
+          "mechanism_tr": "Alkol metformin ile laktik asidoz riskini artırır; yoğun rafine şeker/şerbet ise ani hiperglisemiye yol açar.",
+          "action_tr": "Alkolle birlikte almayın; şerbetli tatlılardan kaçının.",
+          "source": "FDA Metformin Boxed Warning & TEMD Diyabet Kılavuzu"
+        },
+        {
+          "keywords": ["pirinç pilavı", "beyaz pilav", "beyaz ekmek", "pide", "patates kızartması", "börek", "poğaça", "makarna"],
+          "severity": "YELLOW",
+          "title_tr": "Yüksek Glisemik İndeksli Karbonhidrat",
+          "mechanism_tr": "Hızlı emilen nişasta yemek sonrası (postprandiyal) kan şekerini hızla yükseltebilir.",
+          "action_tr": "Yanına yoğurt veya bol lifli salata ekleyip porsiyonu yarım tutun.",
+          "source": "Türkiye Endokrinoloji ve Metabolizma Derneği (TEMD) Rehberi"
+        }
+      ]
+    }
+  ],
+  "demo_presets": [
+    {
+      "id": "ispanakli_borek",
+      "label_tr": "🥟 Ispanaklı Börek & Ayran",
+      "dish_name_tr": "Ev Yapımı Ispanaklı El Açması Börek ve Ayran",
+      "ingredients": ["ıspanak", "börek yufkası (beyaz un)", "beyaz peynir", "soğan", "zeytinyağı", "ayran"],
+      "confidence": 0.91
+    },
+    {
+      "id": "greyfurt_kahvalti",
+      "label_tr": "🍊 Taze Greyfurt Suyu & Kahvaltı Tabağı",
+      "dish_name_tr": "Taze Sıkılmış Greyfurt Suyu ve Salamura Zeytin-Peynir Tabağı",
+      "ingredients": ["greyfurt suyu", "salamura peynir", "zeytin", "haşlanmış yumurta", "beyaz ekmek"],
+      "confidence": 0.95
+    },
+    {
+      "id": "adana_salgam",
+      "label_tr": "🌶️ Adana Kebap, Acılı Şalgam & Turşu",
+      "dish_name_tr": "Pide Üstü Adana Kebap, Şalgam Suyu ve Karışık Turşu",
+      "ingredients": ["kuzu kıyma", "pide", "şalgam suyu", "turşu", "közlenmiş biber", "soğan"],
+      "confidence": 0.89
+    },
+    {
+      "id": "belirsiz_tabak",
+      "label_tr": "🍲 Karışık Ev Yemeği (Düşük Güven Testi)",
+      "dish_name_tr": "Soslu Karışık Sebze Güveci",
+      "ingredients": ["patlıcan", "kabak", "domates sosu"],
+      "confidence": 0.62
+    }
+  ]
+}
